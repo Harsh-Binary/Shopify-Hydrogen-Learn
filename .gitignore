@@ -1,0 +1,11 @@
+node_modules
+/.cache
+/build
+/dist
+/public/build
+/.mf
+.env
+.admin-login.local
+.shopify
+.react-router
+.hydrogen
